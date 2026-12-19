@@ -1,5 +1,7 @@
 # Miez — 3D Café (Web Player)
 
+Version / Versiune: **2.1**
+
 Play directly in your browser: **https://validng.github.io/play-miez-cafe/**
 
 ## English
