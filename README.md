@@ -1,6 +1,6 @@
 # Miez — 3D Café (Web Player)
 
-Version / Versiune: **2.1.1**
+Version / Versiune: **3.0**
 
 Play directly in your browser: **https://validng.github.io/play-miez-cafe/**
 
@@ -15,7 +15,7 @@ Play directly in your browser: **https://validng.github.io/play-miez-cafe/**
 
 ### Saves & Browser Notes
 - Progress, language, and sound settings are stored locally in your browser (IndexedDB / browser storage). Clearing site data resets your café.
-- The first load downloads ~18 MB (cached by the browser for faster repeat visits).
+- The first load downloads ~36 MB (cached by the browser for faster repeat visits).
 - Desktop browsers are recommended (right-click **STOP** works on desktop; mobile browser performance and touch behavior vary).
 
 ---
@@ -31,5 +31,5 @@ Play directly in your browser: **https://validng.github.io/play-miez-cafe/**
 
 ### Salvare și note pentru browser
 - Progresul, limba și sunetul se salvează local în browser (IndexedDB / stocarea site-ului). Ștergerea datelor site-ului resetează cafeneaua.
-- Prima încărcare descarcă ~18 MB (apoi este păstrată în cache-ul browserului).
+- Prima încărcare descarcă ~36 MB (apoi este păstrată în cache-ul browserului).
 - Pentru cea mai bună experiență recomandăm un browser desktop (clic dreapta pentru **STOP** funcționează pe desktop; pe mobil comportamentul poate varia).
