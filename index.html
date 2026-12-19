@@ -6,6 +6,12 @@
     <title>Unity Web Player | CafeGame</title>
     <link rel="shortcut icon" href="TemplateData/favicon.ico">
     <link rel="stylesheet" href="TemplateData/style.css">
+  <style>
+      #unity-canvas { display:block; touch-action:none; user-select:none; -webkit-user-select:none; -webkit-touch-callout:none }
+      #unity-container.unity-mobile { inset:0; overscroll-behavior:none }
+      .unity-desktop #unity-canvas { max-width:100vw; max-height:calc(100dvh - 42px) }
+      #unity-canvas:fullscreen { max-width:none; max-height:none }
+    </style>
   </head>
   <body>
     <div id="unity-container" class="unity-desktop">
@@ -61,7 +67,7 @@
         streamingAssetsUrl: "StreamingAssets",
         companyName: "DNG",
         productName: "CafeGame",
-        productVersion: "2.1",
+        productVersion: "2.1.1",
         showBanner: unityShowBanner,
         // errorHandler: function(err, url, line) {
         //    alert("error " + err + " occurred at line " + line);
@@ -87,7 +93,12 @@
       // JS_FileSystem_Sync() behavior, but in future Unity version, this will be
       // expected to change.
 
-      if (/iPhone|iPad|iPod|Android/i.test(navigator.userAgent)) {
+      config.autoSyncPersistentDataPath = true;
+      canvas.addEventListener('contextmenu', event => event.preventDefault());
+      canvas.addEventListener('gesturestart', event => event.preventDefault(), {passive:false});
+      if (/iPhone|iPad|iPod|Android/i.test(navigator.userAgent) ||
+          (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) {
+        config.devicePixelRatio = Math.min(2, window.devicePixelRatio || 1);
         // Mobile device style: fill the whole browser client area with the game canvas:
 
         var meta = document.createElement('meta');

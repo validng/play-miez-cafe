@@ -1,12 +1,13 @@
 # Miez — 3D Café (Web Player)
 
-Version / Versiune: **2.1**
+Version / Versiune: **2.1.1**
 
 Play directly in your browser: **https://validng.github.io/play-miez-cafe/**
 
 ## English
 
 ### How to play
+- Drag to move around the café. Pinch with two fingers, scroll the mouse wheel or use **− / +** to zoom. Tap the eye to explore with the controls hidden.
 - Click **Open café** to start your shift and follow the first customer's order.
 - Click a machine (or its label) to brew. For espresso and steamed milk, stop the gauge inside the green zone using **STOP**, **Space**, or **right-click** (desktop).
 - Click **Serve**, collect **Tips**, clean tables, wash cups, and buy supplies or upgrades in the **Shop** between shifts.
@@ -22,6 +23,7 @@ Play directly in your browser: **https://validng.github.io/play-miez-cafe/**
 ## Română
 
 ### Cum se joacă
+- Trage cu degetul sau cu mouse-ul pentru a te deplasa prin cafenea. Apropie sau depărtează două degete, folosește rotița mouse-ului sau apasă **− / +** pentru zoom. Apasă pictograma cu ochi pentru a explora cu comenzile ascunse.
 - Apasă **Deschide cafeneaua** pentru a începe tura și urmează rețeta primului client.
 - Dă clic pe aparat (sau eticheta lui) pentru preparare. La espresso și lapte, oprește indicatorul în zona verde cu **STOP**, **Spațiu** sau **clic dreapta** (pe desktop).
 - Alege **Servește**, încasează **Bacșiș**, șterge mesele, spală ceștile și cumpără stocuri sau îmbunătățiri din **Magazin** între zile.
